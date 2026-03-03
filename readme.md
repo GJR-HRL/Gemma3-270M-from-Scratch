@@ -139,14 +139,10 @@ Simpler.
 
 Instead of loading entire dataset in RAM:
 
-You:
-
 - Tokenize TinyStories
 - Store tokens in `.bin` files
 - Use NumPy memmap
 - Stream tokens directly from disk
-
-This is how billion-token datasets are trained safely.
 
 
 # 📦 Dataset
